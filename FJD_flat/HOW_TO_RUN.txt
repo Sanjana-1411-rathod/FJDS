@@ -1,0 +1,23 @@
+=== FJPDS - How to Run ===
+
+STEP 1: Add your Groq API Key
+- Open backend/.env file
+- Replace YOUR_GROQ_API_KEY_HERE with your actual Groq key
+
+STEP 2: Install Backend
+- Open Terminal 1:
+  cd backend
+  npm install
+  npm install groq-sdk
+  node server.js
+
+STEP 3: Run Frontend  
+- Open Terminal 2:
+  cd frontend
+  npm install
+  npm run dev
+
+STEP 4: Open Browser
+  http://localhost:5173
+
+That's it! App will work perfectly!
