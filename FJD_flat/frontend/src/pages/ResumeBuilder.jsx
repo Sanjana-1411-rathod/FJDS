@@ -25,7 +25,7 @@ const ResumeBuilder = () => {
       // For now, simulating the generation, we can hook it to Gemini API later.
       const prompt = `Generate a highly professional, ATS-optimized resume for a ${formData.role}. Experience: ${formData.experience}. Skills: ${formData.skills}.`;
       
-      const res = await fetch('http://localhost:5000/api/chat', {
+      const res = await fetch('https://fjds.onrender.com/api/chat', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ message: prompt })

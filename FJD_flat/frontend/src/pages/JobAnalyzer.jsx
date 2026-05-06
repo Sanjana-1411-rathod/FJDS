@@ -38,7 +38,7 @@ const calcDistance = (c1, c2) => {
   return Math.round(R * 2 * Math.atan2(Math.sqrt(a), Math.sqrt(1-a)));
 };
 
-const BACKEND_URL = 'http://localhost:5000';
+const BACKEND_URL = 'https://fjds.onrender.com';
 
 // ─── Map Modal ───────────────────────────────────────────────────────────────
 const MapModal = ({ jobLocation, onClose }) => {
